@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job application From</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #ffe6f2;
+    background-image: url('https://em-content.zobj.net/source/microsoft-teams/363/rabbit_1f430.png'); background-size: 120px; background-position: center; background-repeat: repeat;
+    background-size: 80px;
+    background-repeat: repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  form {
+    background: #ffffff;
+    padding: 25px 35px;
+    border-radius: 25px;
+    border: 4px solid #ff9ad1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    max-width: 380px; width: 90%;
+  }
+  h2 {
+    text-align: center;
+    color: #d63384;
+  }
+  label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+  }
+  input, textarea, select {
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  button {
+    width: 100%;
+    margin-top: 15px;
+    background: #d63384;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #b42a6f;
+  }
+</style>
+</head>
+<body>
+  <form action="mailto:68540080@go.buu.ac.th?subject=นปโปะชอบคุณ" method="post" enctype="text/plain">
+    <h2>💘 ใบสมัคร 💘</h2>
+
+    <label>ชื่อเล่น:</label>
+    <input type="text" placeholder="ใส่ชื่อที่ต้องการให้ผมเรียกคุณ" required />
+
+    <label>อายุ:</label>
+    <input type="number" min="21" placeholder="บรรลุนิติภาวะอ่ะยัง😉" required />
+
+    <label>สิ่งที่ทำให้คุณยิ้มได้:</label>
+    <input type="text" placeholder=" บอกหน่อยน้า " />
+
+    <label>นิยามความเป็นตัวเอง:</label>
+    <input type="text" placeholder=" อยากรู้ ๆ " />
+
+    <label>ชอบอะไรในตัวนปโปะ:</label>
+    <input type="text" placeholder="  อิอิ  " />
+
+    <label>เหตุผลที่สมัคร:</label>
+<textarea rows="3" placeholder=" ❤️"></textarea>
+
+    
+
+    <button type="submit" onclick="alert('แค่กรอกฟอร์มก็ผ่านแล้วครับกระตุ่ย ❤️');">ส่งใบสมัคร 💌</button>
+  <audio id='loveSound' src='https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg'></audio>
+<script>
+const btn = document.querySelector('button');
+btn.addEventListener('click', ()=>{
+ document.getElementById('loveSound').play();
+});
+</script>
+<div id='hearts'></div>
+<audio id='loveSound' src='https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg'></audio>
+<script>
+const btn = document.querySelector('button');
+btn.addEventListener('click', ()=>{
+ document.getElementById('loveSound').play();
+ createHearts();
+});
+function createHearts(){
+ const container=document.getElementById('hearts');
+ for(let i=0;i<15;i++){
+  let h=document.createElement('div');
+  h.textContent='💖';
+  h.style.position='fixed';
+  h.style.left=Math.random()*100+'%';
+  h.style.bottom='0';
+  h.style.fontSize='20px';
+  h.style.animation='floatUp 2s linear forwards';
+  container.appendChild(h);
+  setTimeout(()=>h.remove(),2000);
+ }
+}
+</script>
+</form>
+<style>@keyframes floatUp{0%{transform:translateY(0);opacity:1;}100%{transform:translateY(-200px);opacity:0;}}</style>
+</body>
+</html>
